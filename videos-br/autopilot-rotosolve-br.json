@@ -1,0 +1,76 @@
+{
+  "service": "Autopilot Brasil — Otimização Automatizada de Processos",
+  "slug": "autopilot-rotosolve-br",
+  "tagline": "25–47x Menos Iterações · 17 Evals · +331% MTBF",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. A otimização que se governa sozinha.",
+      "overlay": "Autopilot Brasil"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Equipes de pesquisa perdendo horas em iterações que não convergem. Um cronômetro que não para de correr.",
+      "voiceover": "Pesquisa e desenvolvimento perdem semanas em iterações ineficientes. A calibração de sistemas complexos leva horas que deveriam ser minutos.",
+      "overlay": "Horas vs Minutos"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. Um cronômetro de engenharia emerge — e gira para trás, sem esforço.",
+      "voiceover": "E se a máquina aprendesse a se calibrar?",
+      "overlay": "E se a calibração fosse automática?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "O Autopilot traçando a curva ideal: 25 a 47 vezes menos iterações, 17 avaliações, convergência limpa.",
+      "voiceover": "Autopilot reduz de 25 a 47 vezes o número de iterações e calibra em 17 avaliações.",
+      "overlay": "25–47x Menos · 17 Evals"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "Cada otimização gera um selo de evidência — reprodutível, verificável.",
+      "voiceover": "Cada otimização registra a própria evidência. Reprodutível, verificável, auditável.",
+      "overlay": "Evidência · Reprodutível"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Três dials de precisão: 45→12 min, +331% MTBF, 82→95%.",
+      "voiceover": "Calibração de 45 para 12 minutos. Tempo entre falhas 331% maior. Rendimento de 82% para 95%.",
+      "overlay": "45→12 min · +331% MTBF · 82→95%"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Selos que se assentam: PNI, BNDES. Horizonte europeu ao fundo.",
+      "voiceover": "Política Nacional de Inteligência Artificial e normas de P&D do BNDES. Da Estônia, com o rigor europeu.",
+      "overlay": "PNI · BNDES P&D · Estônia"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "Incluso no QCOS Platform · softquantus.com"
+    }
+  ]
+}

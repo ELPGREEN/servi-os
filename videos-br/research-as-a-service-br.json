@@ -1,0 +1,76 @@
+{
+  "service": "Pesquisa Quântica como Serviço Brasil",
+  "slug": "research-as-a-service-br",
+  "tagline": "220K GPU-Hours · GDPR · GlassBox Evidence",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. A infraestrutura que a ciência brasileira merece.",
+      "overlay": "Pesquisa Quântica como Serviço"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Um laboratório com potencial — e um medidor de custos de infraestrutura que sobe sem parar.",
+      "voiceover": "A pesquisa quântica brasileira tem potencial. Mas o acesso a infraestrutura de alto desempenho custa caro e exige configuração complexa.",
+      "overlay": "Barreira de Infraestrutura"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. Um horizonte europeu emerge, iluminado por uma luz teal.",
+      "voiceover": "E se a infraestrutura viesse com a soberania europeia?",
+      "overlay": "E se a infra viesse soberana?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "Acesso a 220 mil GPU-hours europeus. GDPR e soberania de dados garantidos. Simulador e Autopilot prontos.",
+      "voiceover": "Acesso a 220 mil GPU-hours europeus, com GDPR e soberania de dados. Simulador e Autopilot para prototipagem imediata.",
+      "overlay": "220K GPU-h · GDPR · Simulador"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "Cada resultado nasce com evidência — reprodutível, publicável, verificável.",
+      "voiceover": "Cada resultado nasce com evidência. Reprodutível, publicável, verificável.",
+      "overlay": "Reprodutibilidade · Evidência"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Dois dials de precisão: 45→12 min, +331% MTBF.",
+      "voiceover": "Por trás, a mesma infraestrutura: calibração de 45 para 12 minutos, tempo entre falhas 331% maior.",
+      "overlay": "45→12 min · +331% MTBF"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Selos que se assentam: PNI, FINEP, BNDES. Estônia na origem, ciência em qualquer lugar.",
+      "voiceover": "Política Nacional de Inteligência Artificial, fomento à pesquisa da FINEP e do BNDES. Estônia na origem.",
+      "overlay": "PNI · FINEP · BNDES · Estônia"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "A partir de R$25K por projeto · softquantus.com"
+    }
+  ]
+}

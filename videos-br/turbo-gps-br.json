@@ -1,0 +1,76 @@
+{
+  "service": "Turbo GPS Brasil — Previsibilidade de Custos Cloud",
+  "slug": "turbo-gps-br",
+  "tagline": "ROI Toll · Previsão antes da Execução · BRL",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. Previsibilidade antes do custo.",
+      "overlay": "Turbo GPS Brasil"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Faturas em dólar que mudam de valor enquanto se olha. Um projeto é cancelado — a tela escurece.",
+      "voiceover": "Faturas em dólar, câmbio instável e projetos cancelados porque o custo estourou o orçamento. Quem decide hoje não enxerga o amanhã.",
+      "overlay": "Custos Imprevisíveis"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. Uma linha de luz emerge, reta, previsível.",
+      "voiceover": "E se o custo fosse previsto antes da execução?",
+      "overlay": "E se o custo fosse previsível?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "Um dashboard: cada job, um custo projetado. O ROI Toll bloqueia o que não se justifica — com elegância, sem drama.",
+      "voiceover": "Turbo GPS prevê o custo de cada processamento antes de executar. O ROI Toll bloqueia o que não se justifica.",
+      "overlay": "Previsão · ROI Toll"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "Um dashboard corporativo em Reais, alimentado por API. O CFO observa com calma.",
+      "voiceover": "Dashboards corporativos em Reais, alimentados por API. Transparência para o CFO, controle para o CTO.",
+      "overlay": "API BRL · Transparência"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Dois dials de precisão: 45→12 min, +331% MTBF.",
+      "voiceover": "Por trás, a mesma infraestrutura: calibração de 45 para 12 minutos, tempo entre falhas 331% maior.",
+      "overlay": "45→12 min · +331% MTBF"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Selos que se assentam: LGPD, BCB. Horizonte europeu ao fundo.",
+      "voiceover": "LGPD e normas de gestão financeira do Banco Central. Ordem europeia na origem, previsão brasileira.",
+      "overlay": "LGPD · BCB · Estônia"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "A partir de R$250/mês · softquantus.com"
+    }
+  ]
+}

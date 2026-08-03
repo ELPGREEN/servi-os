@@ -1,0 +1,76 @@
+{
+  "service": "Plataforma de Auditoria Quântica Brasil",
+  "slug": "qap-br",
+  "tagline": "White-Label · GlassBox · QuantumLock Licensing",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. A plataforma que carrega a sua marca.",
+      "overlay": "Plataforma de Auditoria Quântica"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Uma consultoria diante de um vazio: sem plataforma, sem escala, sem evidência para oferecer.",
+      "voiceover": "Consultorias que querem auditar infraestrutura quântica de clientes não podem construir a plataforma do zero. O custo e a complexidade são proibitivos.",
+      "overlay": "Caro · Complexo"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. Um anel de luz se abre — e dentro dele, o seu logotipo.",
+      "voiceover": "E se a plataforma carregasse a sua marca?",
+      "overlay": "E se a plataforma fosse sua?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "Uma plataforma white-label: GlassBox gerando evidência, QuantumLock processando licenças.",
+      "voiceover": "Plataforma white-label, sua. GlassBox gera a evidência, QuantumLock processa as licenças — e a margem de cada auditoria é sua.",
+      "overlay": "White-Label · GlassBox · QuantumLock"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "Trilhas de evidência verificáveis, do início ao fim de cada auditoria.",
+      "voiceover": "Cada auditoria entrega trilhas de evidência verificáveis — do início ao fim.",
+      "overlay": "Trilhas Verificáveis"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Dois dials de precisão: 45→12 min, +331% MTBF.",
+      "voiceover": "Por trás, a mesma infraestrutura: calibração de 45 para 12 minutos, tempo entre falhas 331% maior.",
+      "overlay": "45→12 min · +331% MTBF"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Selos que se assentam: LGPD, BCB, PNSI. Horizonte europeu ao fundo.",
+      "voiceover": "LGPD, normas de auditoria do Banco Central e PNSI. Soberania europeia na origem.",
+      "overlay": "LGPD · BCB · PNSI · Estônia"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "Licença + Margem por Auditoria · softquantus.com"
+    }
+  ]
+}

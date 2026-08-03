@@ -1,0 +1,76 @@
+{
+  "service": "Integração Quântica de Hardware Brasil",
+  "slug": "hardware-integration-br",
+  "tagline": "11 LOC · Provider Registry · OEM Partnership",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. Integração na escala do seu hardware.",
+      "overlay": "Integração Quântica de Hardware"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Um fabricante diante de um painel de integração complexo — equipes grandes, meses de calendário.",
+      "voiceover": "Fabricantes que querem entregar orquestração encontram integrações de meses e equipes inteiras dedicadas a um único projeto.",
+      "overlay": "Meses · Equipes Grandes"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. Onze linhas de luz se alinham, perfeitamente.",
+      "voiceover": "E se a integração coubesse em onze linhas?",
+      "overlay": "E se coubesse em 11 linhas?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "Um SDK, um segredo, onze linhas de código. O Provider Registry isola cada cliente nativamente.",
+      "voiceover": "Um SDK, um segredo, onze linhas de código. O Provider Registry isola clientes nativamente e cada adaptador é validado em tempo real.",
+      "overlay": "11 LOC · Provider Registry · Assurance"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "SLAs enterprise e evidência a cada execução — um pacote de luz selado para licitações.",
+      "voiceover": "SLAs enterprise-grade e evidência a cada execução. O que você precisa para licitações públicas.",
+      "overlay": "SLAs · Evidência"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Dois dials de precisão: 45→12 min, +331% MTBF.",
+      "voiceover": "Por trás, a mesma infraestrutura: calibração de 45 para 12 minutos, tempo entre falhas 331% maior.",
+      "overlay": "45→12 min · +331% MTBF"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Selos que se assentam: Lei do Mercado Digital Brasileiro, BCB. Tecnologia europeia, fabricação nacional.",
+      "voiceover": "Lei do Mercado Digital Brasileiro e normas de licitação do Banco Central. Tecnologia europeia, fabricação brasileira.",
+      "overlay": "Mercado Digital · BCB · Nacional"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "OEM Partnership · softquantus.com"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "service": "QCOS Inside Brasil — Embedamento para Fabricantes Brasileiros",
+  "slug": "qcos-inside-br",
+  "tagline": "11 LOC · Provider Registry · OEM",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. Governança embutida no seu hardware.",
+      "overlay": "QCOS Inside Brasil"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Um fabricante diante de uma linha de montagem: o produto exige governança que ele não consegue construir sozinho. Meses passam.",
+      "voiceover": "Um fabricante que entrega hardware precisa entregar também governança e orquestração. Construir isso internamente custa meses e equipes grandes.",
+      "overlay": "Meses de Desenvolvimento"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. Um anel de luz se encaixa em uma peça de hardware, perfeitamente.",
+      "voiceover": "E se a governança viesse embutida no hardware?",
+      "overlay": "E se a orquestração fosse embutida?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "Onze linhas de código contra quarenta e uma. O fabricante mantém o controle; a orquestração fica com a SoftQuantus.",
+      "voiceover": "QCOS Inside: 11 linhas de código contra 41 — 73% menos código. Você mantém o controle do hardware; nós, a orquestração.",
+      "overlay": "11 LOC · -73% · Provider Registry"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "Isolamento multi-tenant nativo: cada cliente, um compartimento de luz separado. Evidência a cada execução.",
+      "voiceover": "Isolamento multi-tenant nativo e evidência a cada execução. Confiança para clientes, licitações e reguladores.",
+      "overlay": "Multi-Tenant · Evidência"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Dois dials de precisão: 45→12 min, +331% MTBF.",
+      "voiceover": "Por trás, a mesma infraestrutura: calibração de 45 para 12 minutos, tempo entre falhas 331% maior.",
+      "overlay": "45→12 min · +331% MTBF"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Selos que se assentam: Lei do Mercado Digital Brasileiro, BCB. Tecnologia europeia, fabricação brasileira.",
+      "voiceover": "Lei do Mercado Digital Brasileiro e normas de licitação do Banco Central. Tecnologia europeia, fabricação nacional.",
+      "overlay": "Mercado Digital · BCB · Europa + Brasil"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "OEM Partnership · softquantus.com"
+    }
+  ]
+}

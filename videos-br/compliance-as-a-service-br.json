@@ -1,0 +1,76 @@
+{
+  "service": "Compliance Quântico Automatizado Brasil",
+  "slug": "compliance-as-a-service-br",
+  "tagline": "LGPD · BCB · PNSI · GDPR · Relatórios Automatizados",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. A conformidade que se escreve sozinha.",
+      "overlay": "Compliance Quântico Automatizado"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Uma mesa com relatórios para múltiplos reguladores, empilhados, cada um exigindo um formato diferente.",
+      "voiceover": "Quem opera no Brasil e na Europa responde a múltiplos reguladores ao mesmo tempo. A conformidade manual é cara, lenta e falha.",
+      "overlay": "Múltiplos Reguladores · Manual"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. As pilhas de relatórios se dissolvem em uma única página de luz.",
+      "voiceover": "E se a conformidade se escrevesse sozinha?",
+      "overlay": "E se o relatório fosse automático?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "Relatórios de conformidade LGPD, BCB, PNSI e GDPR gerados a partir de evidência real de execução.",
+      "voiceover": "Relatórios de conformidade LGPD, BCB, PNSI e GDPR, gerados automaticamente a partir de evidência real de execução.",
+      "overlay": "LGPD · BCB · PNSI · GDPR"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "Um relatório que nasce de um selo criptográfico — não de uma planilha.",
+      "voiceover": "Cada relatório nasce de evidência criptográfica, não de planilhas. O que se audita é o que se executou.",
+      "overlay": "Evidência, não Planilhas"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Dois dials de precisão: 45→12 min, +331% MTBF.",
+      "voiceover": "Por trás, a mesma infraestrutura: calibração de 45 para 12 minutos, tempo entre falhas 331% maior.",
+      "overlay": "45→12 min · +331% MTBF"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Infraestrutura europeia ao fundo. Selos GDPR, LGPD, BCB, PNSI se assentando.",
+      "voiceover": "Infraestrutura europeia e soberania de dados para operações globais. Estônia na origem, rigor em toda parte.",
+      "overlay": "Soberania EU · Estônia"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "A partir de R$50K/ano · softquantus.com"
+    }
+  ]
+}

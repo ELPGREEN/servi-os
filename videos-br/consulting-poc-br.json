@@ -1,0 +1,76 @@
+{
+  "service": "Consultoria Quântica e POC Brasil",
+  "slug": "consulting-poc-br",
+  "tagline": "4 Semanas · Dados Sintéticos · POC → Licença",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. A prova antes do investimento.",
+      "overlay": "Consultoria Quântica e POC"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Executivos hesitantes diante de um investimento que não se prova. Uma porta fechada, sem chave.",
+      "voiceover": "Ninguém compromete um investimento sério sem prova de conceito. E o mercado brasileiro exige estrutura antes da confiança.",
+      "overlay": "Hesitação · Sem POC"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. A porta se abre em luz teal, revelando um caminho de quatro etapas.",
+      "voiceover": "E se a prova viesse antes do investimento?",
+      "overlay": "E se a prova viesse primeiro?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "Uma estrutura de POC de 4 semanas: dados sintéticos, o mesmo pipeline de produção. O que funciona vira licença.",
+      "voiceover": "POC de quatro semanas com dados sintéticos, no mesmo pipeline de produção. O que funciona vira licença.",
+      "overlay": "4 Semanas · Dados Sintéticos · POC → Licença"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "Evidência criptográfica nascendo já durante a POC — GlassBox desde o início.",
+      "voiceover": "Durante a POC, a evidência já nasce: GlassBox registra cada etapa desde o início.",
+      "overlay": "Evidência desde o Início"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Três dials de precisão: 45→12 min, +331% MTBF, 82→95%.",
+      "voiceover": "Por trás, a mesma infraestrutura: calibração de 45 para 12 minutos, tempo entre falhas 331% maior, rendimento de 82% para 95%.",
+      "overlay": "45→12 min · +331% MTBF · 82→95%"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Selos que se assentam: LGPD, BNDES, FINEP, PIB. Horizonte europeu ao fundo.",
+      "voiceover": "LGPD para dados sintéticos, normas de P&D do BNDES e FINEP, Política Industrial Brasileira. Estônia na origem.",
+      "overlay": "LGPD · BNDES · FINEP · PIB"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "A partir de R$75K por POC · softquantus.com"
+    }
+  ]
+}

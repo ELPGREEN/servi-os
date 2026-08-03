@@ -1,0 +1,76 @@
+{
+  "service": "Capacitação Quântica Brasil",
+  "slug": "training-enablement-br",
+  "tagline": "Em Português · Expert Agents · Mesma Plataforma de Produção",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 7,
+      "visual": "Logo SoftQuantus em linha fina sobre navy. Um anel de luz teal respira. Slow push-in.",
+      "voiceover": "SoftQuantus innovative OÜ. O conhecimento, na língua do seu negócio.",
+      "overlay": "Capacitação Quântica Brasil"
+    },
+    {
+      "scene": 2,
+      "title": "A Dependência",
+      "duration": 12,
+      "visual": "Uma equipe diante de um manual em outro idioma. Um treinamento caro, distante, inacessível.",
+      "voiceover": "Equipes corporativas precisam de formação quântica. Não existe programa estruturado em português — e a barreira do idioma custa caro.",
+      "overlay": "Sem PT-BR · Barreira"
+    },
+    {
+      "scene": 3,
+      "title": "O Respiro",
+      "duration": 12,
+      "visual": "Tudo escurece. O manual se traduz sozinho em luz teal.",
+      "voiceover": "E se a capacitação acontecesse na língua do negócio?",
+      "overlay": "E se fosse em português?"
+    },
+    {
+      "scene": 4,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "Treinamento em português na mesma plataforma de produção. Expert Agents traduzindo o problema de negócio em circuito.",
+      "voiceover": "Treinamento em português na mesma plataforma de produção. Expert Agents traduzem o problema de negócio em circuito — sem programação quântica.",
+      "overlay": "PT-BR · Expert Agents · Produção"
+    },
+    {
+      "scene": 5,
+      "title": "Governança e Confiança",
+      "duration": 12,
+      "visual": "Depois do treinamento, auto-serviço — com evidência a cada aprendizado.",
+      "voiceover": "Depois do treinamento, auto-serviço com evidência. Cada aprendizado, comprovável.",
+      "overlay": "Auto-Serviço · Evidência"
+    },
+    {
+      "scene": 6,
+      "title": "Evidência",
+      "duration": 12,
+      "visual": "Dois dials de precisão: 45→12 min, +331% MTBF.",
+      "voiceover": "Por trás, a mesma infraestrutura: calibração de 45 para 12 minutos, tempo entre falhas 331% maior.",
+      "overlay": "45→12 min · +331% MTBF"
+    },
+    {
+      "scene": 7,
+      "title": "Soberania",
+      "duration": 12,
+      "visual": "Selos que se assentam: PNI, LGPD. Horizonte europeu ao fundo.",
+      "voiceover": "Política Nacional de Inteligência Artificial e LGPD. Formação europeia, rigor brasileiro.",
+      "overlay": "PNI · LGPD · Estônia"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 11,
+      "visual": "Logo final. O anel teal completa um giro e fica imóvel.",
+      "voiceover": "O controle absoluto não se anuncia. Ele se demonstra.",
+      "overlay": "R$10K–R$50K por curso · softquantus.com"
+    }
+  ]
+}
