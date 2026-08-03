@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SoftQuantus innovative OÜ — Serviços &amp; Scripts de Vídeo</title>
+<title>SoftQuantus innovative OÜ — Ofertas Comerciais</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--navy:#0c1b33;--teal:#0a7f6e;--teal-dim:rgba(10,127,110,.1);--gold:#b45309;--gold-dim:rgba(180,83,9,.1);--purple:#5b21b6;--purple-dim:rgba(91,33,182,.1);--red:#991b1b;--slate:#4b5563;--muted:#6b7280;--border:#e5e7eb;--bg:#f9f8f6;--white:#ffffff;--fd:'Playfair Display',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;--fm:'JetBrains Mono',monospace}
+:root{--navy:#0c1b33;--teal:#0a7f6e;--teal-dim:rgba(10,127,110,.1);--gold:#b45309;--gold-dim:rgba(180,83,9,.1);--purple:#5b21b6;--purple-dim:rgba(91,33,182,.1);--slate:#4b5563;--muted:#6b7280;--border:#e5e7eb;--bg:#f9f8f6;--white:#ffffff;--fd:'Playfair Display',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;--fm:'JetBrains Mono',monospace}
 html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);font-size:16px}
 .page{width:210mm;min-height:297mm;background:#fff;display:flex;flex-direction:column;box-shadow:0 6px 32px rgba(0,0,0,.2);overflow:hidden;margin:16px auto}
 @page{size:A4 portrait;margin:0}
@@ -19,15 +19,14 @@ html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);fo
 .tagline{font-family:var(--fm);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
 .sub-tagline{font-size:10px;color:var(--muted);margin-top:2px}
 .content{flex:1;padding:20px 28px 20px 28px;font-size:11px;color:var(--slate);line-height:1.65}
-.content h1{font-family:var(--fd);font-size:22px;font-weight:800;color:var(--navy);margin-bottom:10px}
+.content h1{font-family:var(--fd);font-size:22px;font-weight:800;color:var(--navy);margin-bottom:6px}
 .content h2{font-family:var(--fd);font-size:16px;font-weight:700;color:var(--navy);margin:16px 0 8px 0;padding-bottom:4px;border-bottom:1px solid var(--border)}
-.content h3{font-family:var(--fd);font-size:13px;font-weight:600;color:var(--navy);margin:12px 0 6px 0}
+.content h3{font-family:var(--fd);font-size:13px;font-weight:700;color:var(--navy);margin-bottom:4px}
 .content p{margin-bottom:8px}
-.content ul,.content ol{margin:6px 0 8px 20px}
-.content li{margin-bottom:4px}
+.content ul{margin:4px 0 8px 18px}
+.content li{margin-bottom:3px}
 .content a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--teal-dim)}
 .content a:hover{border-bottom-color:var(--teal)}
-.content code{font-family:var(--fm);font-size:10px;background:var(--bg);padding:1px 5px;border:1px solid var(--border);border-radius:3px;color:var(--navy)}
 .content table{width:100%;border-collapse:collapse;margin:8px 0;font-size:10.5px}
 .content th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-family:var(--fm);font-size:8.5px;letter-spacing:.08em;font-weight:500}
 .content td{padding:6px 10px;border-bottom:1px solid var(--border);vertical-align:top}
@@ -35,25 +34,21 @@ html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);fo
 .content hr{border:none;border-top:1px solid var(--border);margin:16px 0}
 .content strong{color:var(--navy)}
 .content .tag{display:inline-block;font-family:var(--fm);font-size:8px;padding:2px 7px;border-radius:3px;font-weight:500;margin-right:4px}
-.badge-en{background:#e6f7f0;color:#0a7f6e}
-.badge-br{background:#fff7e6;color:#b45309}
-.badge-video{background:var(--purple-dim);color:var(--purple)}
-.badge-operational{background:#e6f7f0;color:#0a7f6e}
-.badge-verified{background:#fff7e6;color:#b45309}
-.advantages li{color:#003d2e;margin-bottom:3px}
-.integration li{color:#1a3a5c;margin-bottom:3px}
-.usecases li{color:#333;margin-bottom:4px}
-.specs td:first-child{font-weight:600;width:40%}
+.badge-offer{background:var(--navy);color:#fff}
+.badge-internal{background:var(--bg);color:var(--muted);border:1px solid var(--border)}
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.card{background:var(--bg);border:1px solid var(--border);border-top:4px solid var(--teal);border-radius:6px;padding:12px 14px}
+.card h3{font-size:13px}
+.card .kw{font-family:var(--fm);font-size:8.5px;color:var(--teal);margin:6px 0;line-height:1.7}
+.card .who{font-size:9.5px;color:var(--muted);margin-bottom:4px}
+.card .deliver{font-size:10px;color:var(--slate)}
+.kwline{font-family:var(--fm);font-size:9px;color:var(--teal);line-height:1.8}
+.ops{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+.ops div{background:var(--teal-dim);border:1px solid var(--teal);border-radius:4px;padding:6px 10px;font-size:9.5px;color:#003d2e;text-align:center}
 .footer{border-top:1px solid var(--border);padding:12px 28px;display:flex;justify-content:space-between;align-items:center;flex-shrink:0;font-size:8px;color:var(--muted)}
 .f-logo{font-family:var(--fd);font-size:12px;font-weight:700;color:var(--navy)}
 .f-logo span{color:var(--teal)}
 .f-conf{font-family:var(--fm);letter-spacing:.06em}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.card{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:10px 14px}
-.card h3{font-size:11px;margin:0 0 4px 0}
-.card p{font-size:9px;margin:0;color:var(--muted)}
-.card a{font-size:10px}
 </style>
 </head>
 <body>
@@ -63,86 +58,77 @@ html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);fo
 <div class="logo">Soft<span>Quantus</span> innovative OÜ</div>
 <div class="tagline-block">
 <div class="tag">CONFIDENTIAL</div>
-<div class="sub-tagline">Estonia Registry: 17048927 | Serviços &amp; Vídeos</div>
+<div class="sub-tagline">Estonia Registry: 17048927 | services.softquantus.com</div>
 </div>
 </div>
 <div class="content">
 
-<h1>SoftQuantus innovative OÜ — Serviços &amp; Scripts de Vídeo</h1>
-<p><span class="tag badge-operational">17 Serviços</span> <span class="tag badge-verified">17 Scripts de Vídeo</span> <span class="tag badge-video">JSON</span></p>
+<h1>Três ofertas. Todo o futuro em IA e computação quântica.</h1>
+<p>SoftQuantus innovative OÜ vende <strong>três ofertas compreensíveis</strong>. Por trás delas, uma pilha completa de capacidades técnicas — você não contrata componentes, contrata o resultado.</p>
 
-<h2>Índice de Serviços</h2>
-<p>Todos os serviços — versões originais (EN) e adaptadas para o Brasil (BR) — com links para páginas HTML e scripts de vídeo institucional em JSON.</p>
-
-<h2>Serviços Core (EN)</h2>
-<div class="grid">
-<div class="card"><h3>QCOS</h3><p>Quantum Cloud Operating System</p><p><a href="services/qcos.html">Página</a></p></div>
-<div class="card"><h3>SynapseX AI</h3><p>Plataforma de IA Híbrida</p><p><a href="services/synapsex-ai.html">Página</a></p></div>
-<div class="card"><h3>QuantumLock</h3><p>Camada de Criptografia Pós-Quântica</p><p><a href="services/quantumlock.html">Página</a></p></div>
-<div class="card"><h3>GlassBox</h3><p>Atestado Criptográfico e Auditoria</p><p><a href="services/glassbox.html">Página</a></p></div>
-<div class="card"><h3>Turbo GPS</h3><p>Previsibilidade de Custos Cloud</p><p><a href="services/turbo-gps.html">Página</a></p></div>
-<div class="card"><h3>PSR Routing</h3><p>Predictive Success-Probability Routing</p><p><a href="services/psr-routing.html">Página</a></p></div>
-<div class="card"><h3>Autopilot Rotosolve</h3><p>Otimização de Circuitos</p><p><a href="services/autopilot-rotosolve.html">Página</a></p></div>
-<div class="card"><h3>QCOS Inside</h3><p>OEM/Embedded</p><p><a href="services/qcos-inside.html">Página</a></p></div>
+<h2>Ofertas</h2>
+<div class="grid-3">
+<div class="card">
+<h3>1 · AI Automation Pilot</h3>
+<p class="who">Para empresas que querem automatizar processos, documentos, oportunidades ou atendimento.</p>
+<div class="kw">agentes de IA · automação de processos · análise documental · oportunidades · atendimento · RAG</div>
+<p class="deliver">Piloto em semanas. Evidência em cada ação. Escala depois da prova.</p>
+</div>
+<div class="card">
+<h3>2 · Private AI Platform</h3>
+<p class="who">Implantação da SynapseX em ambientes empresariais, privados ou regulados.</p>
+<div class="kw">modelos · agentes · RAG · governança · controle de custos · integração de dados internos · soberania</div>
+<p class="deliver">Nó privado. Trilha auditável. LGPD e GDPR.</p>
+</div>
+<div class="card">
+<h3>3 · Research and Custom Engineering</h3>
+<p class="who">Para universidades, centros HPC, fabricantes e equipes de pesquisa.</p>
+<div class="kw">QCOS · benchmarking · simulação · workflow híbrido · otimização · integração de hardware e provedores · algoritmos proprietários · P&D</div>
+<p class="deliver">Quantum + HPC + engenharia de software sob medida. POC em 4 semanas.</p>
+</div>
 </div>
 
-<h2>Serviços Adaptados para o Brasil (BR)</h2>
-<p><a href="services-br/index.html">→ Catálogo completo em português (services-br/index.html)</a></p>
-<div class="grid">
-<div class="card"><h3>QCOS Brasil</h3><p>Orquestração Quântica Soberana</p><p><a href="services-br/qcos-br.html">Página</a> · <a href="videos-br/qcos-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/qcos-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>SynapseX Brasil</h3><p>IA Privada para Governança</p><p><a href="services-br/synapsex-ai-br.html">Página</a> · <a href="videos-br/synapsex-ai-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/synapsex-ai-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>QuantumLock Brasil</h3><p>Blindagem Criptográfica Pós-Quântica</p><p><a href="services-br/quantumlock-br.html">Página</a> · <a href="videos-br/quantumlock-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/quantumlock-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>GlassBox Brasil</h3><p>Recibo de Auditoria LGPD/BCB</p><p><a href="services-br/glassbox-br.html">Página</a> · <a href="videos-br/glassbox-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/glassbox-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Turbo GPS Brasil</h3><p>Previsibilidade de Custos Cloud</p><p><a href="services-br/turbo-gps-br.html">Página</a> · <a href="videos-br/turbo-gps-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/turbo-gps-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>PSR Brasil</h3><p>Roteamento Inteligente de Processamentos</p><p><a href="services-br/psr-routing-br.html">Página</a> · <a href="videos-br/psr-routing-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/psr-routing-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Autopilot Brasil</h3><p>Otimização Automatizada de Processos</p><p><a href="services-br/autopilot-rotosolve-br.html">Página</a> · <a href="videos-br/autopilot-rotosolve-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/autopilot-rotosolve-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>QCOS Inside Brasil</h3><p>Embedamento para Fabricantes</p><p><a href="services-br/qcos-inside-br.html">Página</a> · <a href="videos-br/qcos-inside-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/qcos-inside-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Security Audit Brasil</h3><p>Auditoria Quântica de Segurança</p><p><a href="services-br/security-audit-br.html">Página</a> · <a href="videos-br/security-audit-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/security-audit-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Compliance Brasil</h3><p>Compliance Quântico Automatizado</p><p><a href="services-br/compliance-as-a-service-br.html">Página</a> · <a href="videos-br/compliance-as-a-service-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/compliance-as-a-service-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>SynapseX IaaS Brasil</h3><p>IA Corporativa Brasil</p><p><a href="services-br/synapsex-iaas-br.html">Página</a> · <a href="videos-br/synapsex-iaas-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/synapsex-iaas-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Cost Optimization Brasil</h3><p>Otimização de Custos Quânticos</p><p><a href="services-br/cost-optimization-br.html">Página</a> · <a href="videos-br/cost-optimization-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/cost-optimization-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Consulting/POC Brasil</h3><p>Consultoria Quântica e POC</p><p><a href="services-br/consulting-poc-br.html">Página</a> · <a href="videos-br/consulting-poc-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/consulting-poc-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Training Brasil</h3><p>Capacitação Quântica Brasil</p><p><a href="services-br/training-enablement-br.html">Página</a> · <a href="videos-br/training-enablement-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/training-enablement-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Hardware Integration Brasil</h3><p>Integração Quântica de Hardware</p><p><a href="services-br/hardware-integration-br.html">Página</a> · <a href="videos-br/hardware-integration-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/hardware-integration-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>QAP Brasil</h3><p>Plataforma de Auditoria Quântica</p><p><a href="services-br/qap-br.html">Página</a> · <a href="videos-br/qap-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/qap-br.pptx">📊 PPTX</a></p></div>
-<div class="card"><h3>Research-a-Svc Brasil</h3><p>Pesquisa Quântica como Serviço</p><p><a href="services-br/research-as-a-service-br.html">Página</a> · <a href="videos-br/research-as-a-service-br.json">🎥 Vídeo</a> · <a href="servicos-pptx/research-as-a-service-br.pptx">📊 PPTX</a></p></div>
-</div>
-
-<h2>Scripts de Vídeo Institucional (JSON) e Apresentações (PPTX)</h2>
-<p>Todos os 17 scripts de vídeo em formato JSON para gerador de vídeo e apresentações PPTX para cada serviço. Cada script contém 8 cenas, 90 segundos de duração, com narração, indicações visuais e textos de overlay.</p>
+<h2>Tecnologia por oferta</h2>
 <table>
-<tr><th>Serviço</th><th>Script JSON</th><th>PPTX</th><th>Duração</th><th>Cenas</th></tr>
-<tr><td>QCOS Brasil</td><td><a href="videos-br/qcos-br.json">qcos-br.json</a></td><td><a href="servicos-pptx/qcos-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>SynapseX Brasil</td><td><a href="videos-br/synapsex-ai-br.json">synapsex-ai-br.json</a></td><td><a href="servicos-pptx/synapsex-ai-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>QuantumLock Brasil</td><td><a href="videos-br/quantumlock-br.json">quantumlock-br.json</a></td><td><a href="servicos-pptx/quantumlock-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>GlassBox Brasil</td><td><a href="videos-br/glassbox-br.json">glassbox-br.json</a></td><td><a href="servicos-pptx/glassbox-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Turbo GPS Brasil</td><td><a href="videos-br/turbo-gps-br.json">turbo-gps-br.json</a></td><td><a href="servicos-pptx/turbo-gps-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>PSR Brasil</td><td><a href="videos-br/psr-routing-br.json">psr-routing-br.json</a></td><td><a href="servicos-pptx/psr-routing-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Autopilot Brasil</td><td><a href="videos-br/autopilot-rotosolve-br.json">autopilot-rotosolve-br.json</a></td><td><a href="servicos-pptx/autopilot-rotosolve-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>QCOS Inside Brasil</td><td><a href="videos-br/qcos-inside-br.json">qcos-inside-br.json</a></td><td><a href="servicos-pptx/qcos-inside-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Security Audit Brasil</td><td><a href="videos-br/security-audit-br.json">security-audit-br.json</a></td><td><a href="servicos-pptx/security-audit-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Compliance Brasil</td><td><a href="videos-br/compliance-as-a-service-br.json">compliance-as-a-service-br.json</a></td><td><a href="servicos-pptx/compliance-as-a-service-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>SynapseX IaaS Brasil</td><td><a href="videos-br/synapsex-iaas-br.json">synapsex-iaas-br.json</a></td><td><a href="servicos-pptx/synapsex-iaas-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Cost Optimization Brasil</td><td><a href="videos-br/cost-optimization-br.json">cost-optimization-br.json</a></td><td><a href="servicos-pptx/cost-optimization-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Consulting/POC Brasil</td><td><a href="videos-br/consulting-poc-br.json">consulting-poc-br.json</a></td><td><a href="servicos-pptx/consulting-poc-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Training Brasil</td><td><a href="videos-br/training-enablement-br.json">training-enablement-br.json</a></td><td><a href="servicos-pptx/training-enablement-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Hardware Integration Brasil</td><td><a href="videos-br/hardware-integration-br.json">hardware-integration-br.json</a></td><td><a href="servicos-pptx/hardware-integration-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>QAP Brasil</td><td><a href="videos-br/qap-br.json">qap-br.json</a></td><td><a href="servicos-pptx/qap-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
-<tr><td>Research-a-Svc Brasil</td><td><a href="videos-br/research-as-a-service-br.json">research-as-a-service-br.json</a></td><td><a href="servicos-pptx/research-as-a-service-br.pptx">📊 PPTX</a></td><td>90s</td><td>8</td></tr>
+<tr><th>Oferta</th><th>Tecnologia SoftQuantus</th></tr>
+<tr><td><strong>AI Automation Pilot</strong></td><td>SynapseX (modelos, agentes, RAG) · MCP · GlassBox (evidência)</td></tr>
+<tr><td><strong>Private AI Platform</strong></td><td>SynapseX Private Node · RAG privado · LLM Integration · governança de custos</td></tr>
+<tr><td><strong>Research and Custom Engineering</strong></td><td>QCOS · QuantumLock · GlassBox · Turbo GPS · PSR · Autopilot · hardware integration</td></tr>
 </table>
 
-<h2>Documentação Complementar</h2>
+<h2>Modelo comercial</h2>
+<p>Projetos no modelo <strong>desenvolvimento + plataforma + infraestrutura + consumo + manutenção</strong>. Oferta 1 e 3 por projeto (piloto primeiro); Oferta 2 por implantação + mensalidade. Faixas: R$20K–R$250 mil por projeto; mensal por uso.</p>
+
+<h2>Operações Comerciais</h2>
+<p>Processo completo de vendas, do primeiro contato ao acompanhamento pós-contrato:</p>
+<div class="ops">
+<div>identificação de clientes</div>
+<div>CRM</div>
+<div>qualificação</div>
+<div>reuniões</div>
+<div>propostas</div>
+<div>contratos</div>
+<div>acompanhamento</div>
+<div>marketing comercial</div>
+<div>parceiros</div>
+</div>
+
+<h2>Capacidades internas</h2>
+<p class="kwline">Os 27 itens técnicos existem internamente como capacidades e componentes das ofertas — não são ofertas principais.</p>
 <ul>
-<li><a href="services/COMPILATION_SERVICOS.md">COMPILATION_SERVICOS.md</a> — Compilação de todos os 25 serviços</li>
+<li><a href="services-br/index.html">Catálogo de capacidades BR (27 itens: páginas, scripts 90s, PPTX)</a></li>
+<li><a href="services/index.html">Capacidades EN</a></li>
+<li><a href="videos-br/">Scripts de vídeo institucional (JSON, 8 cenas, 90s)</a></li>
+<li><a href="servicos-pptx/">Apresentações de vendas (PPTX)</a></li>
 </ul>
 
 <hr />
-<p><a href="https://softquantus.com">softquantus.com</a> · <a href="https://github.com/ELPGREEN/servi-os">GitHub: ELPGREEN/servi-os</a></p>
+<p><a href="https://softquantus.com">softquantus.com</a> · <a href="https://synapsex.ai">synapsex.ai</a> · <a href="https://github.com/ELPGREEN/servi-os">GitHub: ELPGREEN/servi-os</a></p>
 
 </div>
 <div class="footer">
 <div class="f-logo">Soft<span>Quantus</span> innovative OÜ</div>
-<div class="f-conf">CONFIDENTIAL — Estonia Registry: 17048927 | Serviços &amp; Vídeos v1.0</div>
+<div class="f-conf">CONFIDENTIAL — Estonia Registry: 17048927 | Ofertas Comerciais v2.0</div>
 </div>
 </div>
 </body>
