@@ -1,0 +1,76 @@
+{
+  "service": "Integração Quântica de Hardware Brasil",
+  "slug": "hardware-integration-br",
+  "tagline": "11 LOC · Provider Registry · OEM Partnership · 73% Menos Código",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 5,
+      "visual": "Logo SoftQuantus, fundo navy, tagline",
+      "voiceover": "SoftQuantus innovative OÜ apresenta a Integração Quântica de Hardware Brasil.",
+      "overlay": "Integração Quântica de Hardware"
+    },
+    {
+      "scene": 2,
+      "title": "O Problema",
+      "duration": 13,
+      "visual": "Fabricantes com integração complexa, equipes grandes, meses de desenvolvimento",
+      "voiceover": "Fabricantes brasileiros de hardware precisam integrar QCOS em seus datacenters, mas a integração tradicional exige equipes grandes e meses de desenvolvimento. O mercado brasileiro valoriza parcerias que fortalecem a cadeia produtiva nacional.",
+      "overlay": "Integração Complexa · Meses · Equipes Grandes"
+    },
+    {
+      "scene": 3,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "1 SDK, 1 Secret, 11 LOC, Provider Registry, QCOS Assurance em tempo real",
+      "voiceover": "1 SDK, 1 segredo, 11 linhas de código — integração mínima para parceiros brasileiros. Provider Registry gerencia isolamento multi-tenant nativamente. QCOS Assurance valida compatibilidade de adapters em tempo real.",
+      "overlay": "1 SDK · 1 Secret · 11 LOC · -73%"
+    },
+    {
+      "scene": 4,
+      "title": "Benefícios",
+      "duration": 13,
+      "visual": "Parceiros mantêm controle, SLAs enterprise, licitações públicas",
+      "voiceover": "Parceiros mantêm controle do hardware enquanto SoftQuantus fornece orquestração. SLAs enterprise-grade via backbone SoftQuantus. Posicionamento como tecnologia europeia com fabricação brasileira.",
+      "overlay": "Controle · SLAs · Licitações · Nacional"
+    },
+    {
+      "scene": 5,
+      "title": "Regulamentação",
+      "duration": 10,
+      "visual": "Selos Lei do Mercado Digital Brasileiro, BCB licitação",
+      "voiceover": "Alinhado com a Lei do Mercado Digital Brasileiro e normas de licitação do Banco Central.",
+      "overlay": "Mercado Digital · BCB Licitação"
+    },
+    {
+      "scene": 6,
+      "title": "Casos de Uso",
+      "duration": 11,
+      "visual": "Fabricantes, datacenters, integradores, consórcios",
+      "voiceover": "Fabricantes de hardware brasileiros. Provedores de datacenter como Locaweb e Umbler. Integradores de sistemas como TIVIT, Stefanini e CI&T. Consórcios de infraestrutura crítica.",
+      "overlay": "Hardware · Datacenter · Integradores · Consórcios"
+    },
+    {
+      "scene": 7,
+      "title": "Pricing",
+      "duration": 10,
+      "visual": "Termos de parceria OEM — negociação customizada",
+      "voiceover": "Termos de parceria OEM com negociação customizada para cada fabricante brasileiro.",
+      "overlay": "OEM Partnership · Customizado"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 6,
+      "visual": "Logo SoftQuantus, link",
+      "voiceover": "Integração quântica de hardware para o Brasil. SoftQuantus innovative OÜ.",
+      "overlay": "softquantus.com"
+    }
+  ]
+}

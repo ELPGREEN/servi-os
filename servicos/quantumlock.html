@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuantumLock — Post-Quantum Cryptography — SoftQuantus Services</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0c1b33;--navy2:#142447;--navy3:#1e3264;--teal:#0a7f6e;--teal-light:#12b09a;--teal-dim:rgba(10,127,110,.1);--gold:#b45309;--gold-light:#d97706;--gold-dim:rgba(180,83,9,.1);--purple:#5b21b6;--purple-dim:rgba(91,33,182,.1);--red:#991b1b;--slate:#4b5563;--muted:#6b7280;--border:#e5e7eb;--bg:#f9f8f6;--white:#ffffff;--fd:'Playfair Display',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;--fm:'JetBrains Mono',monospace}
+html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);font-size:16px}
+.page{width:210mm;min-height:297mm;background:#fff;display:flex;flex-direction:column;box-shadow:0 6px 32px rgba(0,0,0,.2);overflow:hidden;margin:16px auto}
+@page{size:A4 portrait;margin:0}
+@media print{html,body{background:none;padding:0;display:block;font-size:14px}.page{width:210mm;min-height:297mm;box-shadow:none;margin:0;page-break-after:always}}
+.top-bar{height:6px;background:var(--navy);flex-shrink:0;display:flex}
+.top-bar-teal{width:120px;background:var(--teal)}
+.header{padding:22px 28px 18px 28px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;flex-shrink:0}
+.logo{font-family:var(--fd);font-size:17px;font-weight:700;color:var(--navy)}
+.logo span{color:var(--teal)}
+.tagline-block{text-align:right}
+.tagline{font-family:var(--fm);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.sub-tagline{font-size:10px;color:var(--muted);margin-top:2px}
+.content{flex:1;padding:20px 28px 20px 28px;font-size:11px;color:var(--slate);line-height:1.65}
+.content h1{font-family:var(--fd);font-size:22px;font-weight:800;color:var(--navy);margin-bottom:10px}
+.content h2{font-family:var(--fd);font-size:16px;font-weight:700;color:var(--navy);margin:16px 0 8px 0;padding-bottom:4px;border-bottom:1px solid var(--border)}
+.content h3{font-family:var(--fd);font-size:13px;font-weight:600;color:var(--navy);margin:12px 0 6px 0}
+.content h4{font-family:var(--fb);font-size:11px;font-weight:600;color:var(--navy);margin:10px 0 4px 0}
+.content p{margin-bottom:8px}
+.content ul,.content ol{margin:6px 0 8px 20px}
+.content li{margin-bottom:4px}
+.content a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--teal-dim)}
+.content a:hover{border-bottom-color:var(--teal)}
+.content code{font-family:var(--fm);font-size:10px;background:var(--bg);padding:1px 5px;border:1px solid var(--border);border-radius:3px;color:var(--navy)}
+.content pre{background:var(--navy);color:#e2e8f0;padding:12px 14px;border-radius:5px;overflow-x:auto;margin:8px 0;font-size:10px;line-height:1.5}
+.content pre code{background:none;border:none;padding:0;color:inherit;font-size:10px}
+.content blockquote{border-left:3px solid var(--teal);padding:8px 14px;margin:8px 0;background:var(--teal-dim);border-radius:0 5px 5px 0;color:var(--navy);font-size:10.5px}
+.content table{width:100%;border-collapse:collapse;margin:8px 0;font-size:10.5px}
+.content th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-family:var(--fm);font-size:8.5px;letter-spacing:.08em;font-weight:500}
+.content td{padding:6px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+.content tr:hover td{background:var(--bg)}
+.content img{max-width:100%;border-radius:4px;margin:8px 0}
+.content hr{border:none;border-top:1px solid var(--border);margin:16px 0}
+.content strong{color:var(--navy)}
+.content .tag{display:inline-block;font-family:var(--fm);font-size:8px;padding:2px 7px;border-radius:3px;font-weight:500;margin-right:4px}
+.badge-operational{background:#e6f7f0;color:#0a7f6e}
+.badge-verified{background:#fff7e6;color:#b45309}
+.badge-high{background:#ffe6e6;color:#991b1b}
+.badge-medium{background:#fff3e0;color:#e65100}
+.badge-low{background:#e8eaf6;color:#3f51b5}
+.badge-core{background:var(--teal-dim);color:var(--teal)}
+.badge-security{background:var(--purple-dim);color:var(--purple)}
+.badge-embedded{background:var(--gold-dim);color:var(--gold)}
+.badge-opportunity{background:#fce4ec;color:#c62828}
+.advantages li{color:#003d2e;margin-bottom:3px}
+.integration li{color:#1a3a5c;margin-bottom:3px}
+.usecases li{color:#333;margin-bottom:4px}
+.specs td:first-child{font-weight:600;width:40%}
+.footer{border-top:1px solid var(--border);padding:12px 28px;display:flex;justify-content:space-between;align-items:center;flex-shrink:0;font-size:8px;color:var(--muted)}
+.f-logo{font-family:var(--fd);font-size:12px;font-weight:700;color:var(--navy)}
+.f-logo span{color:var(--teal)}
+.f-conf{font-family:var(--fm);letter-spacing:.06em}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="top-bar"><div class="top-bar-teal"></div></div>
+<div class="header">
+<div class="logo">Soft<span>Quantus</span> innovative OÜ</div>
+<div class="tagline-block">
+<div class="tag">CONFIDENTIAL</div>
+<div class="sub-tagline">Estonia Registry: 17048927</div>
+</div>
+</div>
+<div class="content">
+
+<h1>QuantumLock — Post-Quantum Cryptography</h1>
+<p><span class="tag badge-security">Security & Compliance</span> <span class="tag badge-operational">Operational</span> <span class="tag badge-verified">Bot-Verified 02/08/2026</span></p>
+
+<h2>Description</h2>
+<p>Post-quantum cryptography (NIST ML-DSA-65, ML-KEM-768), execution provenance, and license management. QuantumLock protects against Harvest Now, Decrypt Later attacks by encrypting data with quantum-resistant algorithms today, ensuring long-term security for sensitive workloads with multi-decade lifecycles.</p>
+
+<h2>Key Advantages</h2>
+<ul class="advantages">
+  <li><strong>NIST PQC standards</strong> — ML-DSA-65 (signing) and ML-KEM-768 (key encapsulation) — future-proof against quantum attacks</li>
+  <li><strong>Execution provenance</strong> — chains every job to its hardware origin, creating immutable audit trail</li>
+  <li><strong>License management</strong> — upgrade and recheck workflow for existing customers</li>
+  <li><strong>Cryptographic agility</strong> — supports evolving PQC standards as NIST updates recommendations</li>
+  <li><strong>Harvest Now, Decrypt Later protection</strong> — encrypts data today against future quantum decryption</li>
+  <li><strong>Six-tier execution classification</strong> — real_qpu, qcos_simulator, hpc_simulator, qiskit_simulator, pseudo_quantum, cryptographic</li>
+</ul>
+
+<h2>Technical Specifications</h2>
+<table class="specs">
+<tr><td>PQC Algorithms</td><td>ML-DSA-65 (signing), ML-KEM-768 (key encapsulation)</td></tr>
+<tr><td>Additional Crypto</td><td>Falcon, SLH-DSA (NIST PQC finalists)</td></tr>
+<tr><td>Signing</td><td>Hybrid PQC signing (RSA-4096 + ML-DSA-65)</td></tr>
+<tr><td>Key Management</td><td>QuantumLock KMS — hybrid PQC signing</td></tr>
+<tr><td>Provenance</td><td>Execution chaining: job → hardware → timestamp</td></tr>
+<tr><td>License Tiers</td><td>€0 / €1,490 / €7,900 / €24,900 / €49,000 per year</td></tr>
+<tr><td>Trust Seals</td><td>8 trust seals for compliance verification</td></tr>
+<tr><td>Integration</td><td>TLS/transport layer — transparent to applications</td></tr>
+<tr><td>Compliance</td><td>NIS2, DORA ready out of the box</td></tr>
+</table>
+
+<h2>Why Integrate</h2>
+<ul class="integration">
+  <li>Upgrade existing licenses to QuantumLock — no infrastructure change required</li>
+  <li>Provenance data feeds GlassBox for complete audit trails</li>
+  <li>PQC encryption integrates at the TLS/transport layer — transparent to applications</li>
+  <li>Compliance-ready for NIS2 and DORA requirements out of the box</li>
+  <li>Cryptographic agility — swap algorithms as standards evolve without re-architecture</li>
+  <li>Hybrid signing (RSA-4096 + ML-DSA-65) ensures backward compatibility during transition</li>
+</ul>
+
+<h2>Use Cases</h2>
+<ul class="usecases">
+  <li><strong>Financial Services:</strong> Protect transaction data against future quantum decryption</li>
+  <li><strong>Pharmaceutical R&D:</strong> Secure long-lived IP and clinical trial data</li>
+  <li><strong>Defense/Government:</strong> Classified data with multi-decade sensitivity requirements</li>
+  <li><strong>Cloud Providers:</strong> Offer PQC as a service layer for tenant data</li>
+  <li><strong>Critical Infrastructure:</strong> NIS2-mandated quantum-safe cryptography for operators</li>
+</ul>
+
+<h2>Verification</h2>
+<p><strong>Status:</strong> QuantumLock Trust page accessible on platform; Upgrade to QuantumLock and Recheck license functionality operational</p>
+
+<h2>Pricing</h2>
+<table>
+<tr><th>License Tier</th><th>Annual Price</th><th>Includes</th></tr>
+<tr><td>Basic</td><td>€0</td><td>QuantumLock provenance, basic PQC</td></tr>
+<tr><td>Standard</td><td>€1,490/yr</td><td>PQC signing, license management</td></tr>
+<tr><td>Professional</td><td>€7,900/yr</td><td>Standard + advanced provenance, 8 trust seals</td></tr>
+<tr><td>Enterprise</td><td>€24,900/yr</td><td>Professional + dedicated KMS, SLA</td></tr>
+<tr><td>Gov/Defense</td><td>€49,000/yr</td><td>Enterprise + air-gapped, compliance packages</td></tr>
+</table>
+
+<h2>API Endpoints</h2>
+<table>
+<tr><th>Endpoint</th><th>Method</th><th>Description</th></tr>
+<tr><td><code>/api/v1/platform/QuantumLock-trust</code></td><td>GET</td><td>QuantumLock Trust page and license status</td></tr>
+<tr><td><code>/api/v1/platform/licenses</code></td><td>GET</td><td>List all licenses and upgrade options</td></tr>
+<tr><td><code>/api/v1/platform/QCOS/jobs</code></td><td>GET</td><td>Job provenance data with QuantumLock signatures</td></tr>
+</table>
+
+<hr />
+<p><a href="index.html">&larr; Back to Services Catalog</a> | <a href="https://softquantus.com">softquantus.com</a></p>
+
+</div>
+<div class="footer">
+<div class="f-logo">Soft<span>Quantus</span> innovative OÜ</div>
+<div class="f-conf">CONFIDENTIAL — Estonia Registry: 17048927</div>
+</div>
+</div>
+</body>
+</html>

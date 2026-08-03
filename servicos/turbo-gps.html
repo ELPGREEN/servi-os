@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turbo GPS — Financial Predictability — SoftQuantus Services</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0c1b33;--navy2:#142447;--navy3:#1e3264;--teal:#0a7f6e;--teal-light:#12b09a;--teal-dim:rgba(10,127,110,.1);--gold:#b45309;--gold-light:#d97706;--gold-dim:rgba(180,83,9,.1);--purple:#5b21b6;--purple-dim:rgba(91,33,182,.1);--red:#991b1b;--slate:#4b5563;--muted:#6b7280;--border:#e5e7eb;--bg:#f9f8f6;--white:#ffffff;--fd:'Playfair Display',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;--fm:'JetBrains Mono',monospace}
+html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);font-size:16px}
+.page{width:210mm;min-height:297mm;background:#fff;display:flex;flex-direction:column;box-shadow:0 6px 32px rgba(0,0,0,.2);overflow:hidden;margin:16px auto}
+@page{size:A4 portrait;margin:0}
+@media print{html,body{background:none;padding:0;display:block;font-size:14px}.page{width:210mm;min-height:297mm;box-shadow:none;margin:0;page-break-after:always}}
+.top-bar{height:6px;background:var(--navy);flex-shrink:0;display:flex}
+.top-bar-teal{width:120px;background:var(--teal)}
+.header{padding:22px 28px 18px 28px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;flex-shrink:0}
+.logo{font-family:var(--fd);font-size:17px;font-weight:700;color:var(--navy)}
+.logo span{color:var(--teal)}
+.tagline-block{text-align:right}
+.tagline{font-family:var(--fm);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.sub-tagline{font-size:10px;color:var(--muted);margin-top:2px}
+.content{flex:1;padding:20px 28px 20px 28px;font-size:11px;color:var(--slate);line-height:1.65}
+.content h1{font-family:var(--fd);font-size:22px;font-weight:800;color:var(--navy);margin-bottom:10px}
+.content h2{font-family:var(--fd);font-size:16px;font-weight:700;color:var(--navy);margin:16px 0 8px 0;padding-bottom:4px;border-bottom:1px solid var(--border)}
+.content h3{font-family:var(--fd);font-size:13px;font-weight:600;color:var(--navy);margin:12px 0 6px 0}
+.content h4{font-family:var(--fb);font-size:11px;font-weight:600;color:var(--navy);margin:10px 0 4px 0}
+.content p{margin-bottom:8px}
+.content ul,.content ol{margin:6px 0 8px 20px}
+.content li{margin-bottom:4px}
+.content a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--teal-dim)}
+.content a:hover{border-bottom-color:var(--teal)}
+.content code{font-family:var(--fm);font-size:10px;background:var(--bg);padding:1px 5px;border:1px solid var(--border);border-radius:3px;color:var(--navy)}
+.content pre{background:var(--navy);color:#e2e8f0;padding:12px 14px;border-radius:5px;overflow-x:auto;margin:8px 0;font-size:10px;line-height:1.5}
+.content pre code{background:none;border:none;padding:0;color:inherit;font-size:10px}
+.content blockquote{border-left:3px solid var(--teal);padding:8px 14px;margin:8px 0;background:var(--teal-dim);border-radius:0 5px 5px 0;color:var(--navy);font-size:10.5px}
+.content table{width:100%;border-collapse:collapse;margin:8px 0;font-size:10.5px}
+.content th{background:var(--navy);color:#fff;padding:7px 10px;text-align:left;font-family:var(--fm);font-size:8.5px;letter-spacing:.08em;font-weight:500}
+.content td{padding:6px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+.content tr:hover td{background:var(--bg)}
+.content img{max-width:100%;border-radius:4px;margin:8px 0}
+.content hr{border:none;border-top:1px solid var(--border);margin:16px 0}
+.content strong{color:var(--navy)}
+.content .tag{display:inline-block;font-family:var(--fm);font-size:8px;padding:2px 7px;border-radius:3px;font-weight:500;margin-right:4px}
+.badge-operational{background:#e6f7f0;color:#0a7f6e}
+.badge-verified{background:#fff7e6;color:#b45309}
+.badge-high{background:#ffe6e6;color:#991b1b}
+.badge-medium{background:#fff3e0;color:#e65100}
+.badge-low{background:#e8eaf6;color:#3f51b5}
+.badge-core{background:var(--teal-dim);color:var(--teal)}
+.badge-security{background:var(--purple-dim);color:var(--purple)}
+.badge-embedded{background:var(--gold-dim);color:var(--gold)}
+.badge-opportunity{background:#fce4ec;color:#c62828}
+.advantages li{color:#003d2e;margin-bottom:3px}
+.integration li{color:#1a3a5c;margin-bottom:3px}
+.usecases li{color:#333;margin-bottom:4px}
+.specs td:first-child{font-weight:600;width:40%}
+.footer{border-top:1px solid var(--border);padding:12px 28px;display:flex;justify-content:space-between;align-items:center;flex-shrink:0;font-size:8px;color:var(--muted)}
+.f-logo{font-family:var(--fd);font-size:12px;font-weight:700;color:var(--navy)}
+.f-logo span{color:var(--teal)}
+.f-conf{font-family:var(--fm);letter-spacing:.06em}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="top-bar"><div class="top-bar-teal"></div></div>
+<div class="header">
+<div class="logo">Soft<span>Quantus</span> innovative OÜ</div>
+<div class="tagline-block">
+<div class="tag">CONFIDENTIAL</div>
+<div class="sub-tagline">Estonia Registry: 17048927</div>
+</div>
+</div>
+<div class="content">
+
+<h1>Turbo GPS — Financial Predictability</h1>
+<p><span class="tag badge-core">Core Platform</span> <span class="tag badge-operational">Operational</span> <span class="tag badge-verified">Bot-Verified 02/08/2026</span></p>
+
+<h2>Description</h2>
+<p>Financial predictability pipeline — Turbo GPS applies a 3-stage decision process before every quantum execution: GPS Simulator (free) → Algorithmic ROI Toll (mathematical cost-benefit gate) → QPU. The ROI toll blocks jobs where the expected cost exceeds the projected value, preventing wasted execution on degraded qubits or unsuitable simulators. Enterprises with >€10K/month in quantum spend see 67% cost reduction and payback in 1.6 months.</p>
+
+<h2>Key Advantages</h2>
+<ul class="advantages">
+  <li><strong>67% cloud cost reduction</strong> proven via Turbo GPS pre-execution gate</li>
+  <li><strong>Payback in 1.6 months</strong> (1,000 tasks/month baseline)</li>
+  <li><strong>Pre-execution cost prediction</strong> — know the cost before running, not after</li>
+  <li><strong>Automatic job blocking</strong> — degraded qubits are blocked before waste occurs</li>
+  <li><strong>Pay-as-you-go pricing</strong> — ideal for energy/utilities sector with variable spend</li>
+  <li><strong>Scalable billing plans</strong> — €50, €150, €500, €1,000/month tiers</li>
+</ul>
+
+<h2>Technical Specifications</h2>
+<table class="specs">
+<tr><td>Pipeline Stages</td><td>GPS Simulator → ROI Toll → QPU</td></tr>
+<tr><td>GPS Simulator</td><td>Free — no cost for simulation runs</td></tr>
+<tr><td>ROI Toll</td><td>Mathematical cost-benefit gate before hardware execution</td></tr>
+<tr><td>Cost Prediction</td><td>Per-job cost estimate before execution</td></tr>
+<tr><td>Billing Plans</td><td>€50, €150, €500, €1,000/month</td></tr>
+<tr><td>Usage API</td><td><code>/api/v1/platform/usage</code> — real-time tracking</td></tr>
+<tr><td>Integration Point</td><td>Job submission pipeline — no code changes required</td></tr>
+<tr><td>Target Spend</td><td>Enterprises with >€10K/month quantum spend</td></tr>
+</table>
+
+<h2>Why Integrate</h2>
+<ul class="integration">
+  <li>Integrate before any QPU spend — ROI toll prevents waste at the gate</li>
+  <li>Works with existing cloud billing plans (€50–€1,000/month tiers)</li>
+  <li>Usage tracking API feeds enterprise cost dashboards and financial systems</li>
+  <li>Ideal for enterprises with >€10K/month quantum spend seeking predictability</li>
+  <li>GPS Simulator provides free validation before committing to hardware costs</li>
+  <li>No code changes required — integrates at job submission level</li>
+</ul>
+
+<h2>Use Cases</h2>
+<ul class="usecases">
+  <li><strong>Enterprise Quantum Spend Management:</strong> Predict and control costs before execution</li>
+  <li><strong>Logistics Optimization:</strong> ROI gate ensures only profitable optimizations run on QPU</li>
+  <li><strong>Financial Modeling:</strong> Prevent wasted spend on unsuitable circuits</li>
+  <li><strong>Energy Sector:</strong> Pay-as-you-go model for variable quantum workloads</li>
+  <li><strong>R&D Departments:</strong> Free GPS Simulator for prototyping before hardware commitment</li>
+</ul>
+
+<h2>Verification</h2>
+<p><strong>Status:</strong> Billing page with plans (€50, €150, €500, €1,000); usage API tracking functional</p>
+
+<h2>Pricing</h2>
+<p><strong>Included In:</strong> Included in QCOS Platform — no additional charge</p>
+
+<h2>API Endpoints</h2>
+<table>
+<tr><th>Endpoint</th><th>Method</th><th>Description</th></tr>
+<tr><td><code>/api/v1/platform/usage</code></td><td>GET</td><td>Usage tracking and cost analytics</td></tr>
+<tr><td><code>/api/v1/ledger/budgets</code></td><td>GET/POST</td><td>Budget management and blocking</td></tr>
+</table>
+
+<hr />
+<p><a href="index.html">&larr; Back to Services Catalog</a> | <a href="https://softquantus.com">softquantus.com</a></p>
+
+</div>
+<div class="footer">
+<div class="f-logo">Soft<span>Quantus</span> innovative OÜ</div>
+<div class="f-conf">CONFIDENTIAL — Estonia Registry: 17048927</div>
+</div>
+</div>
+</body>
+</html>

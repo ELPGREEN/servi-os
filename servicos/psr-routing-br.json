@@ -1,0 +1,76 @@
+{
+  "service": "PSR Brasil — Roteamento Inteligente de Processamentos",
+  "slug": "psr-routing-br",
+  "tagline": "+18,5 Pontos de Fidelidade · Kalman Filters · Zero Código",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 5,
+      "visual": "Logo SoftQuantus, fundo navy, tagline",
+      "voiceover": "SoftQuantus innovative OÜ apresenta o PSR Brasil.",
+      "overlay": "PSR Brasil"
+    },
+    {
+      "scene": 2,
+      "title": "O Problema",
+      "duration": 13,
+      "visual": "Workloads computacionais intensivos, recursos mal utilizados, retrabalho",
+      "voiceover": "Empresas brasileiras que executam workloads computacionais intensivos enfrentam custos crescentes com hardware e energia. A seleção ineficiente de recursos resulta em desperdício e resultados imprecisos.",
+      "overlay": "Desperdício · Recursos Ineficientes"
+    },
+    {
+      "scene": 3,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "PSR routing diagram, Kalman Filters em ação, pipeline existente",
+      "voiceover": "O PSR Brasil usa Kalman Filters para prever qualidade de recursos em milissegundos, entregando 18,5 pontos a mais de fidelidade vs. seleção aleatória. Zero mudança de código — integra-se ao pipeline existente.",
+      "overlay": "Kalman Filters · +18,5 pts · Zero Código"
+    },
+    {
+      "scene": 4,
+      "title": "Benefícios",
+      "duration": 13,
+      "visual": "API QCOS compartilhada, redução de custos, mais resultados corretos",
+      "voiceover": "Compartilha API QCOS com todos os outros serviços — ponto de integração único. Reduz custos de computação para empresas brasileiras com workloads intensivos.",
+      "overlay": "API QCOS · Menos Retrabalho · Menos Custo"
+    },
+    {
+      "scene": 5,
+      "title": "Regulamentação",
+      "duration": 10,
+      "visual": "Selos LGPD, BCB resiliência operacional",
+      "voiceover": "Alinhado com LGPD para eficiência de processamento de dados e normas de resiliência operacional do Banco Central.",
+      "overlay": "LGPD · BCB"
+    },
+    {
+      "scene": 6,
+      "title": "Casos de Uso",
+      "duration": 11,
+      "visual": "Bancos, logística, telecom, energia",
+      "voiceover": "Bancos para processamento de transações em tempo real. Logística para otimização de rotas. Telecomunicações para gerenciamento de rede. Energia para otimização de distribuição.",
+      "overlay": "Bancos · Logística · Telecom · Energia"
+    },
+    {
+      "scene": 7,
+      "title": "Pricing",
+      "duration": 10,
+      "visual": "Incluso no QCOS Platform",
+      "voiceover": "PSR Brasil está incluso no QCOS Platform — sem custo adicional.",
+      "overlay": "Incluso no QCOS Platform"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 6,
+      "visual": "Logo SoftQuantus, link",
+      "voiceover": "Roteamento inteligente para o Brasil. SoftQuantus innovative OÜ.",
+      "overlay": "softquantus.com"
+    }
+  ]
+}

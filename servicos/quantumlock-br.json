@@ -1,0 +1,76 @@
+{
+  "service": "QuantumLock Brasil — Blindagem Criptográfica Pós-Quântica",
+  "slug": "quantumlock-br",
+  "tagline": "NIST PQC · ML-DSA-65 · ML-KEM-768",
+  "duration_seconds": 90,
+  "aspect_ratio": "16:9",
+  "style": "institutional",
+  "language": "pt-BR",
+  "target_market": "Brazil",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Abertura",
+      "duration": 5,
+      "visual": "Logo SoftQuantus, fundo navy, tagline",
+      "voiceover": "SoftQuantus innovative OÜ apresenta o QuantumLock Brasil.",
+      "overlay": "QuantumLock Brasil"
+    },
+    {
+      "scene": 2,
+      "title": "A Ameaça",
+      "duration": 14,
+      "visual": "Ilustração de ataque cibernético, dados sendo coletados, ameaça quântica futura",
+      "voiceover": "O Brasil é um dos maiores alvos de ataques cibernéticos na América Latina. A ameaça Harvest Now, Decrypt Later é real: adversários coletam dados cifrados hoje para decifrar com computadores quânticos futuros.",
+      "overlay": "Harvest Now · Decrypt Later"
+    },
+    {
+      "scene": 3,
+      "title": "A Solução",
+      "duration": 12,
+      "visual": "QuantumLock integrando na camada TLS, padrões NIST PQC",
+      "voiceover": "O QuantumLock Brasil implementa os padrões NIST PQC — ML-DSA-65 e ML-KEM-768 — para proteção contra ataques quânticos futuros. Integração transparente na camada TLS, sem mudança de infraestrutura existente.",
+      "overlay": "NIST PQC · ML-DSA-65 · ML-KEM-768"
+    },
+    {
+      "scene": 4,
+      "title": "Benefícios",
+      "duration": 13,
+      "visual": "Proteção PQC, cadeia de proveniência, licenciamento com upgrade",
+      "voiceover": "Cadeia de proveniência vincula cada transação ao hardware — essencial para auditoria do Banco Central. Licenciamento com upgrade e recheck para ambientes regulados. Proteção por décadas.",
+      "overlay": "Proveniência · Upgrade · Recheck · Décadas"
+    },
+    {
+      "scene": 5,
+      "title": "Regulamentação",
+      "duration": 10,
+      "visual": "Selos LGPD, PNSI, BCB cibersegurança",
+      "voiceover": "Alinhado com LGPD para segurança de dados, PNSI, e resoluções do Banco Central sobre cibersegurança.",
+      "overlay": "LGPD · PNSI · BCB"
+    },
+    {
+      "scene": 6,
+      "title": "Casos de Uso",
+      "duration": 11,
+      "visual": "Bancos, telecom, energia, governo",
+      "voiceover": "Bancos para proteção de dados de clientes. Telecomunicações para infraestrutura crítica. Empresas de energia para proteção de SCADA. Órgãos governamentais para dados sensíveis.",
+      "overlay": "Bancos · Telecom · Energia · Governo"
+    },
+    {
+      "scene": 7,
+      "title": "Pricing",
+      "duration": 10,
+      "visual": "Licença a partir de R$7.450/ano, parcelamento em BRL",
+      "voiceover": "Licença a partir de R$7.450 por ano, com parcelamento em BRL e suporte local.",
+      "overlay": "A partir de R$7.450/ano · BRL"
+    },
+    {
+      "scene": 8,
+      "title": "CTA",
+      "duration": 5,
+      "visual": "Logo SoftQuantus, link",
+      "voiceover": "Blindagem criptográfica pós-quântica para o Brasil. SoftQuantus innovative OÜ.",
+      "overlay": "softquantus.com"
+    }
+  ]
+}
