@@ -41,7 +41,13 @@ html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);fo
 .card h3{font-size:13px}
 .card .kw{font-family:var(--fm);font-size:8.5px;color:var(--teal);margin:6px 0;line-height:1.7}
 .card .who{font-size:9.5px;color:var(--muted);margin-bottom:4px}
-.card .deliver{font-size:10px;color:var(--slate)}
+.card .deliver{font-size:10px;color:var(--slate);margin-bottom:6px}
+.card .who{font-size:9.5px;color:var(--muted);margin-bottom:4px}
+.card .cta-row{margin-top:10px}
+.btn{display:inline-block;background:var(--navy);color:#fff !important;border:none;padding:7px 12px;border-radius:4px;font-family:var(--fm);font-size:9px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:0 6px 6px 0}
+.btn:hover{background:var(--teal)}
+.btn-outline{background:transparent;color:var(--navy) !important;border:1px solid var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff !important}
 .kwline{font-family:var(--fm);font-size:9px;color:var(--teal);line-height:1.8}
 .ops{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
 .ops div{background:var(--teal-dim);border:1px solid var(--teal);border-radius:4px;padding:6px 10px;font-size:9.5px;color:#003d2e;text-align:center}
@@ -64,43 +70,38 @@ html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);fo
 <div class="content">
 
 <h1>Três ofertas. Todo o futuro em IA e computação quântica.</h1>
-<p>SoftQuantus innovative OÜ vende <strong>três ofertas compreensíveis</strong>. Por trás delas, uma pilha completa de capacidades técnicas — você não contrata componentes, contrata o resultado.</p>
+<p>SoftQuantus innovative OÜ resolve <strong>três problemas</strong>: automação, governança de IA e engenharia científica. Você não contrata componentes técnicos — contrata o resultado.</p>
 
 <h2>Ofertas</h2>
 <div class="grid-3">
 <div class="card">
-<a href="ai-automation-pilot.html" style="border:none"><h3>1 · AI Automation Pilot</h3></a>
-<p class="who">Para empresas que querem automatizar processos, documentos, oportunidades ou atendimento.</p>
-<div class="kw">agentes de IA · automação de processos · análise documental · oportunidades · atendimento · RAG</div>
-<p class="deliver">Piloto em semanas. Evidência em cada ação. Escala depois da prova.</p>
+<a href="ai-automation-pilot.html" style="border:none"><h3>AI Automation Pilot</h3></a>
+<p class="deliver">Projetos ágeis para resolver dores imediatas de automação e escalar a produtividade da sua operação.</p>
+<p class="who"><strong>Para quem:</strong> Empresas que precisam automatizar processos internos, análise massiva de documentos ou atendimento inteligente.</p>
+<div class="kw">Agentes de IA · Automação de Fluxos · Análise Documental Avançada</div>
+<p class="cta-row"><a class="btn" href="https://softquantus.com">Agendar reunião</a> <a class="btn btn-outline" href="https://softquantus.com">Falar com especialista</a></p>
 </div>
 <div class="card">
-<a href="private-ai-platform.html" style="border:none"><h3>2 · Private AI Platform</h3></a>
-<p class="who">Implantação da SynapseX em ambientes empresariais, privados ou regulados.</p>
-<div class="kw">modelos · agentes · RAG · governança · controle de custos · integração de dados internos · soberania</div>
-<p class="deliver">Nó privado. Trilha auditável. LGPD e GDPR.</p>
+<a href="private-ai-platform.html" style="border:none"><h3>Private AI Platform</h3></a>
+<p class="deliver">A infraestrutura definitiva para a sua empresa rodar inteligência artificial própria, com governança absoluta e zero vazamento de dados.</p>
+<p class="who"><strong>Para quem:</strong> Ambientes empresariais críticos e setores altamente regulados (Bancos, Defesa, Saúde).</p>
+<div class="kw">Implantação SynapseX · Modelos LLM Privados · Enterprise Agents · RAG Isolado · Controle de Custos · Governança de Dados Internos</div>
+<p class="cta-row"><a class="btn" href="https://softquantus.com">Agendar reunião</a> <a class="btn btn-outline" href="https://softquantus.com">Falar com especialista</a></p>
 </div>
 <div class="card">
-<a href="research-custom-engineering.html" style="border:none"><h3>3 · Research and Custom Engineering</h3></a>
-<p class="who">Para universidades, centros HPC, fabricantes e equipes de pesquisa.</p>
-<div class="kw">QCOS · benchmarking · simulação · workflow híbrido · otimização · integração de hardware e provedores · algoritmos proprietários · P&D</div>
-<p class="deliver">Quantum + HPC + engenharia de software sob medida. POC em 4 semanas.</p>
+<a href="research-custom-engineering.html" style="border:none"><h3>Research and Custom Engineering</h3></a>
+<p class="deliver">Engenharia de vanguarda combinando HPC e software para problemas científicos e desafios algorítmicos complexos.</p>
+<p class="who"><strong>Para quem:</strong> Universidades, Centros de Supercomputação (HPC), Fabricantes de Hardware e Equipes de P&D Científico.</p>
+<div class="kw">Orquestração QCOS · Workflows Híbridos (CPU/GPU/QPU) · Simulação em HPC · Algoritmos Proprietários · Provas de Conceito Quânticas</div>
+<p class="cta-row"><a class="btn" href="https://softquantus.com">Agendar reunião</a> <a class="btn btn-outline" href="https://softquantus.com">Falar com especialista</a></p>
 </div>
 </div>
-
-<h2>Tecnologia por oferta</h2>
-<table>
-<tr><th>Oferta</th><th>Tecnologia SoftQuantus</th></tr>
-<tr><td><strong>AI Automation Pilot</strong></td><td>SynapseX (modelos, agentes, RAG) · MCP · GlassBox (evidência)</td></tr>
-<tr><td><strong>Private AI Platform</strong></td><td>SynapseX Private Node · RAG privado · LLM Integration · governança de custos</td></tr>
-<tr><td><strong>Research and Custom Engineering</strong></td><td>QCOS · QuantumLock · GlassBox · Turbo GPS · PSR · Autopilot · hardware integration</td></tr>
-</table>
 
 <h2>Modelo comercial</h2>
-<p>Projetos no modelo <strong>desenvolvimento + plataforma + infraestrutura + consumo + manutenção</strong>. Oferta 1 e 3 por projeto (piloto primeiro); Oferta 2 por implantação + mensalidade. Faixas: R$20K–R$250 mil por projeto; mensal por uso.</p>
+<p>Projetos no modelo <strong>desenvolvimento + plataforma + infraestrutura + consumo + manutenção</strong>. Oferta 1 e 3 por projeto (piloto primeiro); Oferta 2 por implantação + mensalidade. Faixas: R$20 mil–R$250 mil por projeto; mensal por uso.</p>
 
 <h2>Operações Comerciais</h2>
-<p>Processo completo de vendas, do primeiro contato ao acompanhamento pós-contrato:</p>
+<p>Processo completo de vendas, do primeiro contato ao acompanhamento pós-contrato — identificação de clientes, CRM, qualificação, reuniões, propostas, contratos, acompanhamento, marketing comercial e parceiros.</p>
 <div class="ops">
 <div>identificação de clientes</div>
 <div>CRM</div>
@@ -112,15 +113,6 @@ html,body{width:100%;min-height:100%;background:#c9c9c9;font-family:var(--fb);fo
 <div>marketing comercial</div>
 <div>parceiros</div>
 </div>
-
-<h2>Capacidades internas</h2>
-<p class="kwline">Os 27 itens técnicos existem internamente como capacidades e componentes das ofertas — não são ofertas principais.</p>
-<ul>
-<li><a href="services-br/index.html">Catálogo de capacidades BR (27 itens: páginas, scripts 90s, PPTX)</a></li>
-<li><a href="services/index.html">Capacidades EN</a></li>
-<li><a href="videos-br/">Scripts de vídeo institucional (JSON, 8 cenas, 90s)</a></li>
-<li><a href="servicos-pptx/">Apresentações de vendas (PPTX)</a></li>
-</ul>
 
 <hr />
 <p><a href="https://softquantus.com">softquantus.com</a> · <a href="https://synapsex.ai">synapsex.ai</a> · <a href="https://github.com/ELPGREEN/servi-os">GitHub: ELPGREEN/servi-os</a></p>
